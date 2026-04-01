@@ -1,0 +1,45 @@
+
+XAUUSD AI Trading Bot - Backtest Report
+=======================================
+
+Test Period: 2026-01-24 to 2026-02-23
+Initial Balance: $5,000.00
+Final Balance: $5,303.54
+
+TRADING STATISTICS:
+------------------
+Total Trades: 11
+Winning Trades: 9
+Losing Trades: 2
+Win Rate: 81.82%
+
+P&L ANALYSIS:
+-------------
+Total P&L: $303.54
+Gross Profit: $346.25
+Gross Loss: $42.71
+Profit Factor: 8.11
+
+AVERAGE TRADE METRICS:
+---------------------
+Average Win: $38.47
+Average Loss: $21.36
+
+RISK METRICS:
+-------------
+Maximum Drawdown: 0.43%
+Sharpe Ratio: -2.47
+
+RETURN METRICS:
+--------------
+Total Return: 6.07%
+Annualized Return: 121.83%
+
+CONFIGURATION:
+--------------
+Model Type: ensemble
+Sizing: Risk-per-trade = 0.40%, Pip Value = $1.00, Lot Cap = 10
+Stop Loss: 300 pips
+Take Profit: 200 pips
+Daily Risk Limit: 2.0%
+            
